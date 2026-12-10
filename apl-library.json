@@ -3,7 +3,7 @@
  "package": "labgrid",
  "version": "1.0.0",
  "title": "مكتبة labgrid للغة APL",
- "description": "مكتبة labgrid للغة APL. كلمات عربية للغة APL تلف حزمة labgrid.",
+ "description": "التحكم في الأنظمة المدمجة للاختبار بأسماء عربية: الأهداف ومسارات الإعداد.",
  "entry": "labgrid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
